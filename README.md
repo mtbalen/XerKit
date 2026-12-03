@@ -12,7 +12,8 @@ It's written in Swift with no dependencies, and comes as a command-line tool (`x
 
 ## Command line
 
-Build it with Swift 6.1 or later (on a Mac, install Xcode or the command line tools):
+On a Mac, download `xerkit-macos.zip` from the [latest release](https://github.com/mtbalen/XerKit/releases/latest),
+unzip it and run `xerkit`. Or build it yourself with Swift 6.1 or later:
 
 ```sh
 git clone https://github.com/mtbalen/XerKit.git
@@ -41,7 +42,13 @@ Large exports (over 100 MB) read and check in a couple of seconds.
 
 ## Swift library
 
-Add the package `https://github.com/mtbalen/XerKit.git` to your project, then:
+Add the package to your project:
+
+```swift
+.package(url: "https://github.com/mtbalen/XerKit", from: "0.1.0")
+```
+
+Then:
 
 ```swift
 import XerKit
